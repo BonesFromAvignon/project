@@ -1,2 +1,2 @@
 # Mon projet
-C'est pas du macronisme, promi
+C'est pas du macronisme, promis
